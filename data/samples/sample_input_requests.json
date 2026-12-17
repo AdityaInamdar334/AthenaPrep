@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "subtopic": "Profit & Discount",
+    "difficulty": "Easy",
+    "question_format": "MCQ",
+    "seed": 101,
+    "top_k_references": 3
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "subtopic": "Quadratic Vieta",
+    "difficulty": "Easy",
+    "question_format": "MCQ",
+    "seed": 102,
+    "top_k_references": 3
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "subtopic": "Triangle Inradius",
+    "difficulty": "Easy",
+    "question_format": "MCQ",
+    "seed": 103,
+    "top_k_references": 3
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "subtopic": "Time Speed Distance",
+    "difficulty": "Medium",
+    "question_format": "MCQ",
+    "seed": 104,
+    "top_k_references": 3
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "subtopic": "Time and Work Pipes",
+    "difficulty": "Medium",
+    "question_format": "MCQ",
+    "seed": 105,
+    "top_k_references": 3
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "subtopic": "Logarithms and Progressions",
+    "difficulty": "Medium",
+    "question_format": "MCQ",
+    "seed": 106,
+    "top_k_references": 3
+  }
+]

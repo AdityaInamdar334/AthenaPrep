@@ -1,0 +1,3015 @@
+[
+  {
+    "question": {
+      "question_id": "CAT-QA-001",
+      "section": "Quantitative Aptitude",
+      "topic": "Arithmetic",
+      "subtopic": "Profit, Loss & Successive Discounts",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "A wholesale retailer marks up the price of an electronic component by 40% above its cost price and subsequently offers a seasonal discount of 20% on the marked price. What is the retailer's net percentage profit on the transaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "28%",
+          "distractor_rationale": "Added the interaction term instead of subtracting it."
+        },
+        {
+          "label": "B",
+          "text": "12%",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "10.71%",
+          "distractor_rationale": "Computed profit margin on selling price instead of cost price."
+        },
+        {
+          "label": "D",
+          "text": "20%",
+          "distractor_rationale": "Naive subtraction (markup% - discount%) ignoring that discount applies to marked price."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "Assuming a cost price of Rs. 100, the marked price becomes Rs. 140. Applying a 20% discount on Rs. 140 yields a selling price of Rs. 112, giving a net profit of 12%.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Assume Cost Price (CP) = 100 for clean percentage scaling.",
+          "expression": "CP = 100"
+        },
+        {
+          "step_number": 2,
+          "description": "Compute Marked Price (MP) after a 40% markup.",
+          "expression": "MP = 100 * (1 + 40/100) = 140"
+        },
+        {
+          "step_number": 3,
+          "description": "Apply the 20% discount on MP to obtain Selling Price (SP).",
+          "expression": "SP = 140 * (1 - 20/100) = 112"
+        },
+        {
+          "step_number": 4,
+          "description": "Calculate net profit percentage over CP.",
+          "expression": "Profit% = (112 - 100) = 12%"
+        }
+      ],
+      "concepts_tested": [
+        "Markup and Discount",
+        "Successive Percentage Change",
+        "Cost Price Base"
+      ],
+      "estimated_time_seconds": 75,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-QA-ARITH-01",
+        "KB-QA-ARITH-04"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "40 - 20 - (40*20)/100",
+        "expected_numeric_value": 12.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.536375+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 4.659,
+        "dense_score": 0.3149,
+        "rrf_score": 0.034286
+      },
+      {
+        "doc_id": "KB-QA-ARITH-01",
+        "title": "Percentages, Profit & Loss, and Successive Discounts",
+        "bm25_score": 9.1,
+        "dense_score": 0.8634,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-QA-ARITH-04",
+        "title": "Mixtures, Alligations, and Repeated Replacement",
+        "bm25_score": 2.0864,
+        "dense_score": 0.2378,
+        "rrf_score": 0.030777
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-001",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.2071,
+      "most_similar_id": "KB-QA-EX-01",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": false,
+      "issues": [
+        {
+          "check_name": "difficulty_calibration",
+          "severity": "WARNING",
+          "message": "Target difficulty 'Easy' differs from estimated cognitive difficulty 'Medium'.",
+          "details": {
+            "target": "Easy",
+            "predicted": "Medium"
+          }
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 3.5,
+      "weighted_score": 4.775
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-002",
+      "section": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations & Vieta's Formulas",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "If alpha and beta are the two roots of the quadratic equation x^2 - 7x + 10 = 0, what is the exact value of alpha^2 + beta^2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "39",
+          "distractor_rationale": "Subtracted only 1*alpha*beta instead of 2*alpha*beta."
+        },
+        {
+          "label": "B",
+          "text": "29",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "69",
+          "distractor_rationale": "Added 2*alpha*beta instead of subtracting it."
+        },
+        {
+          "label": "D",
+          "text": "49",
+          "distractor_rationale": "Computed (alpha + beta)^2 without subtracting 2*alpha*beta."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "By Vieta's formulas, alpha + beta = 7 and alpha*beta = 10. Therefore, alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta = 7^2 - 2(10) = 29.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Extract sum and product of roots using Vieta's formulas.",
+          "expression": "alpha + beta = 7, alpha * beta = 10"
+        },
+        {
+          "step_number": 2,
+          "description": "Rewrite alpha^2 + beta^2 using the algebraic identity.",
+          "expression": "alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta"
+        },
+        {
+          "step_number": 3,
+          "description": "Substitute values and simplify.",
+          "expression": "7^2 - 2*10 = 49 - 20 = 29"
+        }
+      ],
+      "concepts_tested": [
+        "Quadratic Equations",
+        "Vieta's Formulas",
+        "Symmetric Root Identities"
+      ],
+      "estimated_time_seconds": 65,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-QA-ALG-01",
+        "KB-QA-ALG-02"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "(7)**2 - 2*(10)",
+        "expected_numeric_value": 29.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.539036+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 4.659,
+        "dense_score": 0.304,
+        "rrf_score": 0.03375
+      },
+      {
+        "doc_id": "KB-QA-ALG-01",
+        "title": "Quadratic Equations, Vieta's Formulas, and Nature of Roots",
+        "bm25_score": 10.1524,
+        "dense_score": 0.8586,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 4.8996,
+        "dense_score": 0.3901,
+        "rrf_score": 0.031746
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-002",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.5893,
+      "most_similar_id": "KB-QA-EX-02",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-003",
+      "section": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "subtopic": "Triangles & Incircle",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "A right-angled triangle has perpendicular sides measuring 8 cm and 15 cm, and a hypotenuse of 17 cm. What is the radius (in cm) of the largest circle that can be inscribed inside this triangle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 cm",
+          "distractor_rationale": "Computed semi-perimeter s instead of Area/s."
+        },
+        {
+          "label": "B",
+          "text": "8.5 cm",
+          "distractor_rationale": "Computed circumradius (c/2) instead of inradius ((a+b-c)/2)."
+        },
+        {
+          "label": "C",
+          "text": "6 cm",
+          "distractor_rationale": "Forgot to divide by 2 in the right-triangle inradius formula."
+        },
+        {
+          "label": "D",
+          "text": "3 cm",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "The largest inscribed circle is the incircle. Its radius is r = Area / s = 60 / 20 = 3 cm (equivalently, r = (a + b - c)/2 = (8 + 15 - 17)/2 = 3 cm).",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Compute the area of the right-angled triangle.",
+          "expression": "Area = (1/2) * 8 * 15 = 60 cm^2"
+        },
+        {
+          "step_number": 2,
+          "description": "Compute the semi-perimeter s.",
+          "expression": "s = (8 + 15 + 17) / 2 = 20 cm"
+        },
+        {
+          "step_number": 3,
+          "description": "Compute inradius r = Area / s.",
+          "expression": "r = 60 / 20 = 3 cm"
+        }
+      ],
+      "concepts_tested": [
+        "Right Triangles",
+        "Inradius",
+        "Area and Semi-Perimeter"
+      ],
+      "estimated_time_seconds": 70,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-QA-GEO-01",
+        "KB-QA-NUM-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "(8 + 15 - 17) / 2",
+        "expected_numeric_value": 3.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.540850+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 4.659,
+        "dense_score": 0.3701,
+        "rrf_score": 0.034839
+      },
+      {
+        "doc_id": "KB-QA-GEO-01",
+        "title": "Triangles, Circles, Similarity, and Mensuration",
+        "bm25_score": 8.9895,
+        "dense_score": 0.9002,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-QA-NUM-01",
+        "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+        "bm25_score": 1.0769,
+        "dense_score": 0.1164,
+        "rrf_score": 0.03101
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-003",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0409,
+      "most_similar_id": "KB-QA-EX-01",
+      "curriculum_alignment_score": 0.9184,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 4.8,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 4.96
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-004",
+      "section": "Quantitative Aptitude",
+      "topic": "Arithmetic",
+      "subtopic": "Time, Speed & Distance",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "An express logistics truck travels from City P to City Q along a fixed highway at a uniform speed of 30 km/h and immediately returns from City Q to City P along the exact same route at a uniform speed of 60 km/h. What is the truck's average speed (in km/h) for the entire round trip?",
+      "options": [
+        {
+          "label": "A",
+          "text": "44 km/h",
+          "distractor_rationale": "Miscomputed combined travel time fraction."
+        },
+        {
+          "label": "B",
+          "text": "45 km/h",
+          "distractor_rationale": "Used simple arithmetic mean (v1+v2)/2 instead of harmonic mean for equal distances."
+        },
+        {
+          "label": "C",
+          "text": "42.4 km/h",
+          "distractor_rationale": "Used geometric mean sqrt(v1*v2) instead of total distance divided by total time."
+        },
+        {
+          "label": "D",
+          "text": "40 km/h",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Because the onward and return distances are identical, average speed equals the harmonic mean 2*v1*v2/(v1+v2) = 2*30*60/(30+60) = 40 km/h.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Let the one-way distance between City P and City Q be D km.",
+          "expression": "Total Distance = 2D"
+        },
+        {
+          "step_number": 2,
+          "description": "Express total travel time as the sum of onward and return times.",
+          "expression": "T = D/30 + D/60 = D*(90)/(1800)"
+        },
+        {
+          "step_number": 3,
+          "description": "Divide total distance by total time to get average speed.",
+          "expression": "Avg Speed = 2D / T = (2 * 30 * 60) / (30 + 60) = 40"
+        }
+      ],
+      "concepts_tested": [
+        "Average Speed",
+        "Harmonic Mean",
+        "Constant Distance"
+      ],
+      "estimated_time_seconds": 80,
+      "retrieved_reference_ids": [
+        "KB-QA-ARITH-03",
+        "KB-QA-ARITH-01",
+        "KB-QA-ARITH-04"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "(2 * 30 * 60) / (30 + 60)",
+        "expected_numeric_value": 40.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.542324+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-ARITH-03",
+        "title": "Time and Work, Pipes & Cisterns, and Efficiency Ratios",
+        "bm25_score": 5.5844,
+        "dense_score": 0.3872,
+        "rrf_score": 0.034839
+      },
+      {
+        "doc_id": "KB-QA-ARITH-01",
+        "title": "Percentages, Profit & Loss, and Successive Discounts",
+        "bm25_score": 2.2394,
+        "dense_score": 0.1665,
+        "rrf_score": 0.032994
+      },
+      {
+        "doc_id": "KB-QA-ARITH-04",
+        "title": "Mixtures, Alligations, and Repeated Replacement",
+        "bm25_score": 2.0864,
+        "dense_score": 0.1956,
+        "rrf_score": 0.032994
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-004",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0161,
+      "most_similar_id": "CAT-QA-002",
+      "curriculum_alignment_score": 0.8929,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": false,
+      "issues": [
+        {
+          "check_name": "difficulty_calibration",
+          "severity": "WARNING",
+          "message": "Target difficulty 'Medium' differs from estimated cognitive difficulty 'Easy'.",
+          "details": {
+            "target": "Medium",
+            "predicted": "Easy"
+          }
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 4.73,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 3.5,
+      "weighted_score": 4.721
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-005",
+      "section": "Quantitative Aptitude",
+      "topic": "Arithmetic",
+      "subtopic": "Time & Work (Pipes and Cisterns)",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "Two inlet pipes A and B can independently fill an industrial storage tank in 15 hours and 20 hours respectively, while an outlet drain pipe C can completely empty the full tank in 60 hours. If all three pipes are opened simultaneously when the tank is empty, in how many hours will the tank be completely full?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 hours",
+          "distractor_rationale": null
+        },
+        {
+          "label": "B",
+          "text": "8.57 hours",
+          "distractor_rationale": "Ignored the outlet pipe C while computing combined filling rate."
+        },
+        {
+          "label": "C",
+          "text": "12 hours",
+          "distractor_rationale": "Arithmetic slip while inverting the combined LCM rate."
+        },
+        {
+          "label": "D",
+          "text": "7.50 hours",
+          "distractor_rationale": "Added the outlet pipe's rate instead of subtracting it."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation_summary": "Taking tank capacity as LCM(15, 20, 60) = 60 units, the net filling rate is 4 + 3 - 1 = 6 units/hour, filling the tank in 10 hours.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Let total tank capacity equal LCM of individual times.",
+          "expression": "Capacity = LCM(15, 20, 60) = 60 units"
+        },
+        {
+          "step_number": 2,
+          "description": "Compute hourly work rate for each pipe (outlet is negative).",
+          "expression": "Rate_A = +4, Rate_B = +3, Rate_C = -1"
+        },
+        {
+          "step_number": 3,
+          "description": "Sum the rates to get net hourly inflow.",
+          "expression": "Net Rate = 6 units/hour"
+        },
+        {
+          "step_number": 4,
+          "description": "Divide total capacity by net hourly inflow.",
+          "expression": "Time = 60 / 6 = 10 hours"
+        }
+      ],
+      "concepts_tested": [
+        "Pipes and Cisterns",
+        "LCM Work Method",
+        "Net Rate"
+      ],
+      "estimated_time_seconds": 100,
+      "retrieved_reference_ids": [
+        "KB-QA-ARITH-03",
+        "KB-DIST-PAT-01",
+        "KB-QA-ARITH-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "1 / (1/15 + 1/20 - 1/60)",
+        "expected_numeric_value": 10.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.543827+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-ARITH-03",
+        "title": "Time and Work, Pipes & Cisterns, and Efficiency Ratios",
+        "bm25_score": 13.6385,
+        "dense_score": 0.9439,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DIST-PAT-01",
+        "title": "CAT Distractor Engineering Taxonomy",
+        "bm25_score": 3.9019,
+        "dense_score": 0.3161,
+        "rrf_score": 0.034294
+      },
+      {
+        "doc_id": "KB-QA-ARITH-01",
+        "title": "Percentages, Profit & Loss, and Successive Discounts",
+        "bm25_score": 2.2394,
+        "dense_score": 0.1888,
+        "rrf_score": 0.033231
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-005",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0196,
+      "most_similar_id": "KB-QA-EX-01",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-006",
+      "section": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "subtopic": "Logarithms & Progressions",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "A geometric progression has first term a_1 = 2 and common ratio r = 2. What is the value of the sum S = log_2(a_1) + log_2(a_2) + ... + log_2(a_7)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "28",
+          "distractor_rationale": null
+        },
+        {
+          "label": "B",
+          "text": "21",
+          "distractor_rationale": "Summed from 0 to k-1 instead of 1 to k (off-by-one error)."
+        },
+        {
+          "label": "C",
+          "text": "49",
+          "distractor_rationale": "Used k^2 instead of k(k+1)/2 for the arithmetic sum."
+        },
+        {
+          "label": "D",
+          "text": "128",
+          "distractor_rationale": "Confused the sum of logarithms with the product term itself."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation_summary": "The i-th term is a_i = 2^i, so log_2(a_i) = i. The sum reduces to 1 + 2 + ... + 7 = 7*8/2 = 28.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Write the general term of the geometric progression.",
+          "expression": "a_i = a_1 * r^(i-1) = 2^i"
+        },
+        {
+          "step_number": 2,
+          "description": "Apply logarithm base 2 to each term.",
+          "expression": "log_2(a_i) = log_2(2^i) = i"
+        },
+        {
+          "step_number": 3,
+          "description": "Sum the first 7 positive integers.",
+          "expression": "S = 7 * (7 + 1) / 2 = 28"
+        }
+      ],
+      "concepts_tested": [
+        "Logarithms",
+        "Geometric Progression",
+        "Arithmetic Series Sum"
+      ],
+      "estimated_time_seconds": 95,
+      "retrieved_reference_ids": [
+        "KB-QA-ALG-01",
+        "KB-DIST-PAT-01",
+        "KB-QA-ALG-02"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "7 * (7 + 1) / 2",
+        "expected_numeric_value": 28.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.545386+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-ALG-01",
+        "title": "Quadratic Equations, Vieta's Formulas, and Nature of Roots",
+        "bm25_score": 3.405,
+        "dense_score": 0.2956,
+        "rrf_score": 0.034562
+      },
+      {
+        "doc_id": "KB-DIST-PAT-01",
+        "title": "CAT Distractor Engineering Taxonomy",
+        "bm25_score": 2.4384,
+        "dense_score": 0.1755,
+        "rrf_score": 0.032979
+      },
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 11.1268,
+        "dense_score": 0.9305,
+        "rrf_score": 0.032787
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-006",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0201,
+      "most_similar_id": "CAT-QA-002",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-007",
+      "section": "Quantitative Aptitude",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures & Repeated Replacement",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "A laboratory vessel initially contains 100 liters of pure acid. 20 liters of the liquid are drawn out and replaced with an equal volume of pure water. This exact process of drawing 20 liters of the resulting mixture and replacing it with water is performed a total of 3 times. How many liters of pure acid remain in the vessel after the 3th operation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "64 liters",
+          "distractor_rationale": "Applied the replacement formula only twice instead of three times."
+        },
+        {
+          "label": "B",
+          "text": "48.80 liters",
+          "distractor_rationale": "Reported the volume of water instead of the remaining pure acid."
+        },
+        {
+          "label": "C",
+          "text": "40 liters",
+          "distractor_rationale": "Assumed a constant amount of pure acid is removed in every iteration (linear subtraction)."
+        },
+        {
+          "label": "D",
+          "text": "51.20 liters",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Each operation retains a fraction (100-20)/100 = 4/5 of the existing acid. After 3 operations, remaining acid = 100 * (4/5)^3 = 51.20 liters.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Identify the retention factor per replacement operation.",
+          "expression": "Retention factor = (100 - 20) / 100 = 4/5"
+        },
+        {
+          "step_number": 2,
+          "description": "Apply the multiplicative factor across 3 independent cycles.",
+          "expression": "Acid_final = 100 * (4/5)^3"
+        },
+        {
+          "step_number": 3,
+          "description": "Evaluate the exact remaining volume of pure acid.",
+          "expression": "Acid_final = 51.2 liters"
+        }
+      ],
+      "concepts_tested": [
+        "Repeated Replacement",
+        "Geometric Decay",
+        "Mixtures"
+      ],
+      "estimated_time_seconds": 135,
+      "retrieved_reference_ids": [
+        "KB-QA-ALG-02",
+        "KB-QA-ARITH-04",
+        "KB-QA-NUM-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "100 * (((100 - 20) / 100) ** 3)",
+        "expected_numeric_value": 51.2,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.547458+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 2.1456,
+        "dense_score": 0.1398,
+        "rrf_score": 0.032994
+      },
+      {
+        "doc_id": "KB-QA-ARITH-04",
+        "title": "Mixtures, Alligations, and Repeated Replacement",
+        "bm25_score": 10.8169,
+        "dense_score": 0.9081,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-QA-NUM-01",
+        "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+        "bm25_score": 2.1255,
+        "dense_score": 0.1375,
+        "rrf_score": 0.032498
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-007",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0169,
+      "most_similar_id": "CAT-QA-001",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-008",
+      "section": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "subtopic": "Inequalities & AM-GM Optimization",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "For all positive real numbers x > 0, what is the minimum possible value of the expression f(x) = 4x + 25/x + 7?",
+      "options": [
+        {
+          "label": "A",
+          "text": "17",
+          "distractor_rationale": "Omitted the factor of 2 in the AM-GM inequality a*x + b/x >= 2*sqrt(a*b)."
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "distractor_rationale": "Forgot to add the constant term c after applying AM-GM."
+        },
+        {
+          "label": "C",
+          "text": "36",
+          "distractor_rationale": "Evaluated f(1) assuming minimum always occurs at x = 1."
+        },
+        {
+          "label": "D",
+          "text": "27",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Since x > 0, both 4x and 25/x are positive. By AM-GM, (4x + 25/x)/2 >= sqrt(4*25) = 10, so 4x + 25/x >= 20. Adding 7 gives the minimum value 27, attained at x = 5/2.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Verify positivity of terms for x > 0 so AM-GM applies.",
+          "expression": "4x > 0 and 25/x > 0"
+        },
+        {
+          "step_number": 2,
+          "description": "Apply AM-GM inequality to the variable terms.",
+          "expression": "4x + 25/x >= 2 * sqrt(4x * 25/x) = 2 * sqrt(100) = 20"
+        },
+        {
+          "step_number": 3,
+          "description": "Check equality condition to ensure attainability.",
+          "expression": "4x = 25/x => x = 5/2 > 0"
+        },
+        {
+          "step_number": 4,
+          "description": "Add the constant term 7 to obtain the global minimum.",
+          "expression": "min f(x) = 20 + 7 = 27"
+        }
+      ],
+      "concepts_tested": [
+        "AM-GM Inequality",
+        "Optimization",
+        "Domain Verification"
+      ],
+      "estimated_time_seconds": 140,
+      "retrieved_reference_ids": [
+        "KB-QA-ALG-02",
+        "KB-QA-EX-02",
+        "KB-QA-NUM-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "2 * sqrt(4 * 25) + 7",
+        "expected_numeric_value": 27.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.549861+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 11.1268,
+        "dense_score": 0.7498,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-QA-EX-02",
+        "title": "Exemplar: Quadratic Roots Transformation",
+        "bm25_score": 2.6296,
+        "dense_score": 0.4631,
+        "rrf_score": 0.034018
+      },
+      {
+        "doc_id": "KB-QA-NUM-01",
+        "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+        "bm25_score": 1.0769,
+        "dense_score": 0.1151,
+        "rrf_score": 0.032016
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-008",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0321,
+      "most_similar_id": "CAT-QA-002",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-009",
+      "section": "Quantitative Aptitude",
+      "topic": "Number System",
+      "subtopic": "Factorials & Highest Power of a Prime",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "How many consecutive trailing zeros appear at the end of the decimal representation of 150! (i.e., the factorial of 150)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "42",
+          "distractor_rationale": "Double-counted multiples of 10 in addition to factors of 5."
+        },
+        {
+          "label": "B",
+          "text": "30",
+          "distractor_rationale": "Counted only multiples of 5 and ignored higher powers (25, 125)."
+        },
+        {
+          "label": "C",
+          "text": "37",
+          "distractor_rationale": null
+        },
+        {
+          "label": "D",
+          "text": "36",
+          "distractor_rationale": "Missed the highest power of 5 contribution."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation_summary": "Trailing zeros equal the highest power of 5 dividing 150! (since factors of 2 are abundant). Using Legendre's formula: floor(150/5)=30 + floor(150/25)=6 + floor(150/125)=1 = 37.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Each trailing zero comes from a factor of 10 = 2 * 5; 5 is the limiting prime.",
+          "expression": "Zeros = v_5(150!)"
+        },
+        {
+          "step_number": 2,
+          "description": "Apply Legendre's formula summing floor(n / 5^k).",
+          "expression": "floor(150/5)=30 + floor(150/25)=6 + floor(150/125)=1"
+        },
+        {
+          "step_number": 3,
+          "description": "Sum all quotients to obtain the exact number of trailing zeros.",
+          "expression": "Total = 37"
+        }
+      ],
+      "concepts_tested": [
+        "Legendre's Formula",
+        "Factorials",
+        "Prime Factorization"
+      ],
+      "estimated_time_seconds": 120,
+      "retrieved_reference_ids": [
+        "KB-QA-NUM-01",
+        "KB-QA-ALG-02",
+        "KB-QA-MOD-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "floor(150/5) + floor(150/25) + floor(150/125)",
+        "expected_numeric_value": 37.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.551753+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-NUM-01",
+        "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+        "bm25_score": 15.6865,
+        "dense_score": 0.9515,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 1.0871,
+        "dense_score": 0.0719,
+        "rrf_score": 0.032304
+      },
+      {
+        "doc_id": "KB-QA-MOD-01",
+        "title": "Permutations, Combinations, Probability, and Inclusion-Exclusion",
+        "bm25_score": 1.0571,
+        "dense_score": 0.0771,
+        "rrf_score": 0.032016
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-009",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0,
+      "most_similar_id": null,
+      "curriculum_alignment_score": 0.9091,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": false,
+      "issues": [
+        {
+          "check_name": "difficulty_calibration",
+          "severity": "WARNING",
+          "message": "Target difficulty 'Hard' differs from estimated cognitive difficulty 'Medium'.",
+          "details": {
+            "target": "Hard",
+            "predicted": "Medium"
+          }
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 4.77,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 3.5,
+      "weighted_score": 4.729
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-QA-010",
+      "section": "Quantitative Aptitude",
+      "topic": "Modern Math",
+      "subtopic": "Combinatorics (Stars and Bars)",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": null,
+      "question_stem": "How many ordered triples of strictly positive integers (x, y, z) satisfy the equation x + y + z = 14?",
+      "options": [
+        {
+          "label": "A",
+          "text": "78",
+          "distractor_rationale": null
+        },
+        {
+          "label": "B",
+          "text": "91",
+          "distractor_rationale": "Used C(n, 2) instead of C(n-1, 2) for divider placement."
+        },
+        {
+          "label": "C",
+          "text": "156",
+          "distractor_rationale": "Forgot to divide by 2! when computing combinations."
+        },
+        {
+          "label": "D",
+          "text": "120",
+          "distractor_rationale": "Used non-negative integer formula C(n+r-1, r-1) instead of positive integer formula C(n-1, r-1)."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation_summary": "By the Stars-and-Bars theorem for strictly positive integers, placing 2 dividers among 13 gaps yields C(13, 2) = 78 ordered triples.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Because x, y, z >= 1, pre-assign 1 unit to each variable: x'=x-1, y'=y-1, z'=z-1 >= 0.",
+          "expression": "x' + y' + z' = 11"
+        },
+        {
+          "step_number": 2,
+          "description": "Apply Stars-and-Bars for 3 non-negative variables summing to N-3.",
+          "expression": "Count = C((11) + 3 - 1, 3 - 1) = C(13, 2)"
+        },
+        {
+          "step_number": 3,
+          "description": "Compute the binomial coefficient.",
+          "expression": "C(13, 2) = (13 * 12) / 2 = 78"
+        }
+      ],
+      "concepts_tested": [
+        "Stars and Bars",
+        "Positive Integer Solutions",
+        "Binomial Coefficients"
+      ],
+      "estimated_time_seconds": 130,
+      "retrieved_reference_ids": [
+        "KB-QA-MOD-01",
+        "KB-QA-NUM-01",
+        "KB-QA-ALG-02"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "binomial(13, 2)",
+        "expected_numeric_value": 78.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.553379+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-QA-MOD-01",
+        "title": "Permutations, Combinations, Probability, and Inclusion-Exclusion",
+        "bm25_score": 20.1919,
+        "dense_score": 0.9853,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-QA-NUM-01",
+        "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+        "bm25_score": 1.0769,
+        "dense_score": 0.0456,
+        "rrf_score": 0.032994
+      },
+      {
+        "doc_id": "KB-QA-ALG-02",
+        "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+        "bm25_score": 1.0871,
+        "dense_score": 0.0407,
+        "rrf_score": 0.032795
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-QA-010",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0489,
+      "most_similar_id": "CAT-QA-008",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-011",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": "Choice architecture\u2014the way options are presented to decision-makers\u2014exerts a measurable influence on everyday economic behavior without restricting freedom of choice. When employers automatically enroll workers into retirement savings plans while preserving an effortless opt-out mechanism, participation rates routinely climb from under 50% to above 85%. Behavioral economists attribute this shift not to coercion, but to status-quo bias and cognitive inertia: individuals tend to accept pre-selected defaults when evaluating complex financial trade-offs feels taxing. Yet default nudges are no panacea; when employees' optimal savings rates vary widely, a uniform default can leave lower-income households over-committed or higher-income earners under-saved unless paired with active periodic review.",
+      "question_stem": "Which of the following best captures the primary purpose of the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To argue that mandatory retirement contributions should completely replace voluntary opt-out schemes.",
+          "distractor_rationale": "Distorts the passage: the author emphasizes preserving freedom of choice, not mandates."
+        },
+        {
+          "label": "B",
+          "text": "To explain how default choice architecture increases participation through behavioral inertia while noting the limits of one-size-fits-all defaults.",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "To prove that behavioral economics has refuted all classical models of rational financial planning.",
+          "distractor_rationale": "Extreme overgeneralization unsupported by the text."
+        },
+        {
+          "label": "D",
+          "text": "To demonstrate that lower-income workers benefit more from automatic enrollment than higher-income workers.",
+          "distractor_rationale": "Reverses/misstates the closing caveat, which notes both groups face mismatched defaults."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "The passage introduces default nudges, explains their mechanism (status-quo bias and cognitive inertia), and concludes with a balanced caveat about heterogeneous optimal savings rates.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Identify the opening thesis: choice architecture shapes decisions via defaults without removing choice.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Note the causal mechanism cited: status-quo bias and cognitive inertia.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Capture the closing contrast ('Yet default nudges are no panacea'): uniform defaults have limitations across income levels.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Main Idea",
+        "Balanced Nuance",
+        "Scope Identification"
+      ],
+      "estimated_time_seconds": 100,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-VARC-EX-01",
+        "KB-VARC-PJ-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "choice architecture",
+          "status-quo bias",
+          "no panacea",
+          "uniform default"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.555788+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 3.7225,
+        "dense_score": 0.1365,
+        "rrf_score": 0.033231
+      },
+      {
+        "doc_id": "KB-VARC-EX-01",
+        "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+        "bm25_score": 11.6909,
+        "dense_score": 0.8433,
+        "rrf_score": 0.032258
+      },
+      {
+        "doc_id": "KB-VARC-PJ-01",
+        "title": "Para Jumbles and Odd One Out Coherence Rules",
+        "bm25_score": 9.2052,
+        "dense_score": 0.3548,
+        "rrf_score": 0.03125
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-011",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0282,
+      "most_similar_id": "KB-VARC-EX-01",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-012",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Para Summary",
+      "subtopic": "Central Argument Synthesis",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": "Search engines and smartphones have transformed how people store information, encouraging 'cognitive offloading'\u2014remembering where to find a fact rather than memorizing the fact itself. Critics fear this habit erodes deep knowledge, yet cognitive scientists observe that external memory aids, from clay tablets to printed encyclopedias, have always freed human working memory for higher-order synthesis. The real educational challenge is not banning digital retrieval, but teaching students how to evaluate source reliability and integrate retrieved facts into coherent mental models.",
+      "question_stem": "Which option best summarizes the essence of the paragraph above?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Like earlier external memory tools, digital cognitive offloading frees mental capacity, so education should focus on source evaluation and synthesis rather than banning digital lookup.",
+          "distractor_rationale": null
+        },
+        {
+          "label": "B",
+          "text": "Memorizing isolated facts is completely unnecessary once students learn how to use search engines.",
+          "distractor_rationale": "Overstates the claim; the paragraph still emphasizes building coherent mental models."
+        },
+        {
+          "label": "C",
+          "text": "Smartphones have permanently destroyed human working memory and should be prohibited in classrooms.",
+          "distractor_rationale": "Contradicts the author's conclusion against banning digital retrieval."
+        },
+        {
+          "label": "D",
+          "text": "Clay tablets and printed encyclopedias were more reliable information sources than modern search engines.",
+          "distractor_rationale": "Invents a comparison not made in the paragraph."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation_summary": "The correct summary preserves both the historical continuity of external memory aids and the prescriptive shift toward evaluation and mental-model synthesis.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Extract core premise: cognitive offloading via digital tools continues a long history of external memory aids.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Extract core conclusion: education should emphasize source evaluation and synthesis rather than bans.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Verify distractors either distort the conclusion or introduce unsupported comparisons.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Para Summary",
+        "Essential Nuance",
+        "Avoiding Distortion"
+      ],
+      "estimated_time_seconds": 90,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-VARC-PJ-01",
+        "KB-VARC-EX-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "cognitive offloading",
+          "external memory aids",
+          "evaluate source reliability",
+          "coherent mental models"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.557391+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 6.2976,
+        "dense_score": 0.1548,
+        "rrf_score": 0.033231
+      },
+      {
+        "doc_id": "KB-VARC-PJ-01",
+        "title": "Para Jumbles and Odd One Out Coherence Rules",
+        "bm25_score": 10.03,
+        "dense_score": 0.8235,
+        "rrf_score": 0.032258
+      },
+      {
+        "doc_id": "KB-VARC-EX-01",
+        "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+        "bm25_score": 7.3427,
+        "dense_score": 0.3473,
+        "rrf_score": 0.03125
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-012",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0204,
+      "most_similar_id": "CAT-VARC-011",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-013",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": "Urban planners have long observed a counterintuitive phenomenon termed 'induced demand': expanding highway lanes to relieve congestion rarely produces lasting reductions in commute times. Within three to five years of widening an arterial corridor, traffic volumes typically expand to consume the added capacity as commuters shift away from public transit, reschedule off-peak trips to peak hours, or relocate to more distant suburbs made temporarily attractive by faster roads. Consequently, cities that treat congestion purely as a supply deficit often enter an expensive cycle of asphalt expansion. By contrast, dynamic congestion pricing and dedicated rapid-transit corridors address peak-hour demand directly, stabilizing travel times without continually enlarging road footprints.",
+      "question_stem": "Based on the passage, which of the following can be most reliably inferred about highway widening projects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They eliminate the need for public transit in suburban corridors.",
+          "distractor_rationale": "Directly contradicts the argument that shifting away from transit worsens congestion."
+        },
+        {
+          "label": "B",
+          "text": "Their congestion-relief benefits are typically eroded over time by behavioral shifts in travel mode, timing, and residential location.",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "They are universally less expensive than building dedicated rapid-transit networks.",
+          "distractor_rationale": "Out-of-scope cost comparison not stated in the passage."
+        },
+        {
+          "label": "D",
+          "text": "They immediately increase commute times on the day the new lanes open.",
+          "distractor_rationale": "Contradicts the passage: roads are 'made temporarily attractive' before volumes expand over 3-5 years."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "The passage explicitly traces how added highway capacity is absorbed within 3-5 years via mode shift, trip rescheduling, and suburban relocation.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Locate the passage's explanation of induced demand over a 3-5 year horizon.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Verify the three behavioral drivers cited: shifting from transit, rescheduling trips, and relocating farther out.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Eliminate distractors that invert the timeline or introduce unsupported cost comparisons.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Inference",
+        "Causal Reasoning",
+        "Eliminating Out-of-Scope Traps"
+      ],
+      "estimated_time_seconds": 125,
+      "retrieved_reference_ids": [
+        "KB-VARC-RC-01",
+        "KB-DIST-PAT-01",
+        "KB-VARC-PS-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "induced demand",
+          "three to five years",
+          "shift away from public transit",
+          "reschedule off-peak trips"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.558958+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-VARC-RC-01",
+        "title": "RC Inference, Main Idea, and Author's Tone Standards",
+        "bm25_score": 16.4853,
+        "dense_score": 0.9462,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DIST-PAT-01",
+        "title": "CAT Distractor Engineering Taxonomy",
+        "bm25_score": 0.0,
+        "dense_score": 0.0037,
+        "rrf_score": 0.032727
+      },
+      {
+        "doc_id": "KB-VARC-PS-01",
+        "title": "Para Summary Evaluation Criteria",
+        "bm25_score": 9.7668,
+        "dense_score": 0.6429,
+        "rrf_score": 0.034286
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-013",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0258,
+      "most_similar_id": "CAT-QA-005",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-014",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Para Summary",
+      "subtopic": "Contrast & Policy Nuance",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": "Renewed enthusiasm for domestic green-technology subsidies reflects a legitimate desire to accelerate decarbonization and insulate supply chains from geopolitical shocks. Nonetheless, when subsidies are tied to rigid local-content quotas that exclude lower-cost foreign components, they can raise the upfront price of solar panels and grid batteries, paradoxically slowing deployment in the short run. Effective industrial policy must therefore calibrate resilience targets against deployment speed, investing in domestic innovation bottlenecks without choking off affordable global inputs during the transition.",
+      "question_stem": "Which of the following best summarizes the author's central point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Governments should abandon all green-technology subsidies because free markets always decarbonize faster.",
+          "distractor_rationale": "Extreme distortion: the author advocates calibrating subsidies, not abandoning them."
+        },
+        {
+          "label": "B",
+          "text": "Local-content quotas are the fastest way to lower the upfront cost of grid batteries.",
+          "distractor_rationale": "Inverts the passage's explicit causal claim that rigid quotas raise upfront prices."
+        },
+        {
+          "label": "C",
+          "text": "While green subsidies support supply-chain resilience, overly rigid local-content rules can raise costs and slow decarbonization, requiring a balance between domestic capability and affordable global inputs.",
+          "distractor_rationale": null
+        },
+        {
+          "label": "D",
+          "text": "Geopolitical shocks have no meaningful effect on renewable-energy supply chains.",
+          "distractor_rationale": "Contradicts the opening acknowledgment of legitimate resilience concerns."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation_summary": "The summary captures the tension between supply-chain resilience and short-run deployment speed, ending with the author's balanced calibration recommendation.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Identify the opening rationale: green subsidies aim at decarbonization and supply-chain resilience.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Identify the 'Nonetheless' pivot: rigid local-content quotas raise costs and slow short-run deployment.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Match the option that synthesizes both halves into the author's balanced policy conclusion.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Para Summary",
+        "Discourse Pivot ('Nonetheless')",
+        "Policy Trade-off"
+      ],
+      "estimated_time_seconds": 115,
+      "retrieved_reference_ids": [
+        "KB-VARC-PS-01",
+        "KB-DIST-PAT-01",
+        "KB-VARC-RC-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "green-technology subsidies",
+          "local-content quotas",
+          "calibrate resilience targets"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.560598+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-VARC-PS-01",
+        "title": "Para Summary Evaluation Criteria",
+        "bm25_score": 20.9595,
+        "dense_score": 0.9563,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DIST-PAT-01",
+        "title": "CAT Distractor Engineering Taxonomy",
+        "bm25_score": 0.0,
+        "dense_score": 0.0127,
+        "rrf_score": 0.032727
+      },
+      {
+        "doc_id": "KB-VARC-RC-01",
+        "title": "RC Inference, Main Idea, and Author's Tone Standards",
+        "bm25_score": 7.9746,
+        "dense_score": 0.6175,
+        "rrf_score": 0.034286
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-014",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0335,
+      "most_similar_id": "CAT-QA-001",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [
+        {
+          "check_name": "option_length_bias",
+          "severity": "WARNING",
+          "message": "Correct option is disproportionately longer than distractors (>2.2x), creating a test-wiseness cue.",
+          "details": {}
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-015",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Reading Comprehension",
+      "subtopic": "Author's Tone & Attitude",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": "Gross Domestic Product (GDP) remains an indispensable gauge of market activity, yet treating it as a proxy for enduring national prosperity commits a subtle accounting error. When a country harvests an old-growth forest or depletes an aquifer to boost quarterly output, standard national accounts record the commercial sale as pure income without deducting the depreciation of natural capital. No corporate chief financial officer would celebrate a surge in cash flow generated by liquidating factory machinery while ignoring asset write-downs on the balance sheet. Natural-capital accounting does not propose discarding GDP; rather, it seeks to pair flow metrics with ecological balance sheets so policymakers can distinguish genuine wealth creation from disguised asset liquidation.",
+      "question_stem": "The author's attitude toward Gross Domestic Product (GDP) is best described as:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Indifferent, suggesting that neither GDP nor ecological balance sheets influence policy decisions.",
+          "distractor_rationale": "Misrepresents the author's constructive policy proposal."
+        },
+        {
+          "label": "B",
+          "text": "Acknowledging its utility for measuring market output while critiquing its blindness to natural-capital depreciation.",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "Uncritically enthusiastic, viewing GDP as a complete measure of ecological and economic well-being.",
+          "distractor_rationale": "Directly contradicts the central critique of the passage."
+        },
+        {
+          "label": "D",
+          "text": "Wholly dismissive, advocating that governments abolish GDP reporting altogether.",
+          "distractor_rationale": "Extreme trap: the author explicitly states natural-capital accounting 'does not propose discarding GDP'."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "The author calls GDP 'an indispensable gauge of market activity' while arguing it must be paired with ecological balance sheets\u2014a balanced, qualified critique.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Note the positive concession: GDP is 'an indispensable gauge of market activity'.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Note the core critique: omitting depreciation of natural capital confuses asset liquidation with income.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Confirm the constructive conclusion: pairing GDP with ecological balance sheets rather than discarding it.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Author's Tone",
+        "Qualified Critique",
+        "Rejecting Extreme Qualifiers"
+      ],
+      "estimated_time_seconds": 145,
+      "retrieved_reference_ids": [
+        "KB-VARC-EX-01",
+        "KB-VARC-PJ-01",
+        "KB-RUBRIC-DIFF-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "indispensable gauge",
+          "depreciation of natural capital",
+          "does not propose discarding GDP"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.562691+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-VARC-EX-01",
+        "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+        "bm25_score": 13.4253,
+        "dense_score": 0.7986,
+        "rrf_score": 0.034562
+      },
+      {
+        "doc_id": "KB-VARC-PJ-01",
+        "title": "Para Jumbles and Odd One Out Coherence Rules",
+        "bm25_score": 9.2052,
+        "dense_score": 0.4431,
+        "rrf_score": 0.03375
+      },
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 3.7225,
+        "dense_score": 0.1246,
+        "rrf_score": 0.030769
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-015",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.1342,
+      "most_similar_id": "KB-VARC-EX-01",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-016",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Reading Comprehension",
+      "subtopic": "Strengthen / Weaken Argument",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": "Several enterprises have deployed automated resume-screening models in the hope of removing human subjectivity from initial hiring stages. Proponents argue that because algorithms evaluate candidates against uniform mathematical weights, they necessarily produce fairer shortlists than fatigued human recruiters. However, supervised machine-learning models trained on a decade of historical hiring decisions inevitably absorb the implicit preferences embedded in those past outcomes\u2014even when explicit demographic attributes are removed, correlated proxies such as postal codes or extracurricular vocabulary can quietly reconstruct historical disparities.",
+      "question_stem": "Which of the following, if true, would most strongly WEAKEN the proponents' claim that automated screening necessarily yields fairer shortlists?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Automated screening reduces the firm's per-hire administrative software cost by 40%.",
+          "distractor_rationale": "Addresses operational cost, not hiring fairness."
+        },
+        {
+          "label": "B",
+          "text": "Human recruiters spend an average of less than thirty seconds reviewing each incoming resume.",
+          "distractor_rationale": "Irrelevant to whether the algorithm itself is fairer; actually supports the fatigue premise."
+        },
+        {
+          "label": "C",
+          "text": "Candidates prefer receiving faster automated status updates during the recruitment process.",
+          "distractor_rationale": "Addresses candidate experience speed, not shortlist fairness."
+        },
+        {
+          "label": "D",
+          "text": "An audit reveals that a model trained on ten years of legacy hiring logs systematically downgrades qualified applicants from underrepresented neighborhoods via zip-code proxies.",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Empirical audit evidence showing proxy-based downgrading of qualified applicants directly refutes the claim that uniform mathematical weights guarantee fairer shortlists.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Isolate the proponents' conclusion: uniform mathematical weights necessarily produce fairer shortlists.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Identify the causal vulnerability: models trained on biased historical logs can replicate disparities through proxy features.",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Select the option providing concrete empirical evidence of proxy-driven unfairness.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Critical Reasoning",
+        "Weakening an Argument",
+        "Proxy Bias"
+      ],
+      "estimated_time_seconds": 150,
+      "retrieved_reference_ids": [
+        "KB-VARC-EX-01",
+        "KB-VARC-PJ-01",
+        "KB-RUBRIC-DIFF-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "uniform mathematical weights",
+          "historical hiring decisions",
+          "correlated proxies"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.564587+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-VARC-EX-01",
+        "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+        "bm25_score": 11.6909,
+        "dense_score": 0.7925,
+        "rrf_score": 0.034562
+      },
+      {
+        "doc_id": "KB-VARC-PJ-01",
+        "title": "Para Jumbles and Odd One Out Coherence Rules",
+        "bm25_score": 9.2052,
+        "dense_score": 0.4389,
+        "rrf_score": 0.03375
+      },
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 3.7225,
+        "dense_score": 0.1309,
+        "rrf_score": 0.030769
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-016",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.028,
+      "most_similar_id": "CAT-VARC-012",
+      "curriculum_alignment_score": 0.8163,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 4.54,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 4.908
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-VARC-017",
+      "section": "Verbal Ability & Reading Comprehension",
+      "topic": "Para Jumbles",
+      "subtopic": "Coherent Ordering & Discourse Links",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": "1. Yet this very conservatism also serves as a vital quality filter, preventing speculative claims from overturning well-tested theories without robust replication.\n2. Scientific revolutions rarely unfold as instant epiphanies; instead, novel hypotheses typically encounter years of skeptical resistance from established peer-review communities.\n3. Historians of science note that ideas such as continental drift were dismissed for decades before seafloor-spreading data provided an undeniable physical mechanism.\n4. Consequently, the tension between institutional skepticism and bold theorizing is not a flaw in science, but the engine that keeps cumulative knowledge both innovative and reliable.",
+      "question_stem": "The four numbered sentences above form a coherent paragraph when rearranged. Which sequence represents the most logical order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 - 2 - 1 - 4",
+          "distractor_rationale": "Opens with a specific historical example before introducing the general thesis."
+        },
+        {
+          "label": "B",
+          "text": "2 - 1 - 3 - 4",
+          "distractor_rationale": "Breaks the flow: sentence 3 illustrates the 'skeptical resistance' introduced in 2 before 1 pivots with 'Yet this very conservatism'."
+        },
+        {
+          "label": "C",
+          "text": "2 - 3 - 4 - 1",
+          "distractor_rationale": "Places the concluding synthesis ('Consequently') before the contrasting premise ('Yet')."
+        },
+        {
+          "label": "D",
+          "text": "2 - 3 - 1 - 4",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Sentence 2 introduces the general thesis (skeptical resistance); 3 provides the concrete historical example (continental drift); 1 pivots ('Yet this very conservatism') to explain its positive role; 4 synthesizes both sides ('Consequently').",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Identify Sentence 2 as the standalone topic sentence introducing skeptical resistance in science.",
+          "expression": null
+        },
+        {
+          "step_number": 2,
+          "description": "Link Sentence 3 immediately after 2 as a concrete historical illustration (continental drift).",
+          "expression": null
+        },
+        {
+          "step_number": 3,
+          "description": "Place Sentence 1 next: 'Yet this very conservatism' refers back to the resistance shown in 2-3 and introduces its benefit.",
+          "expression": null
+        },
+        {
+          "step_number": 4,
+          "description": "Close with Sentence 4 ('Consequently'), synthesizing skepticism and innovation.",
+          "expression": null
+        }
+      ],
+      "concepts_tested": [
+        "Para Jumbles",
+        "General-to-Specific Flow",
+        "Discourse Markers ('Yet', 'Consequently')"
+      ],
+      "estimated_time_seconds": 140,
+      "retrieved_reference_ids": [
+        "KB-VARC-PJ-01",
+        "KB-VARC-EX-01",
+        "KB-RUBRIC-DIFF-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "varc_grounding",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": [
+          "skeptical resistance",
+          "continental drift",
+          "Yet this very conservatism",
+          "Consequently"
+        ]
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.566578+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-VARC-PJ-01",
+        "title": "Para Jumbles and Odd One Out Coherence Rules",
+        "bm25_score": 22.1327,
+        "dense_score": 0.9031,
+        "rrf_score": 0.035124
+      },
+      {
+        "doc_id": "KB-VARC-EX-01",
+        "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+        "bm25_score": 7.3427,
+        "dense_score": 0.3039,
+        "rrf_score": 0.03375
+      },
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 3.7225,
+        "dense_score": 0.0748,
+        "rrf_score": 0.030769
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-VARC-017",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0241,
+      "most_similar_id": "CAT-VARC-012",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-018",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables & Percentage Growth",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": "Annual Revenue (in Rs. Crores) of Four SaaS Companies:\n| Company   | FY24 Revenue | FY25 Revenue |\n|-----------|--------------|--------------|\n| AlphaTech | 120          | 150          |\n| BetaCorp  | 200          | 240          |\n| GammaSys  | 160          | 208          |\n| DeltaLabs | 250          | 285          |",
+      "question_stem": "Which company recorded the highest year-on-year percentage revenue growth from FY24 to FY25, and what was its growth rate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AlphaTech (25.0%)",
+          "distractor_rationale": "Second-highest percentage growth; miscomputed GammaSys's base."
+        },
+        {
+          "label": "B",
+          "text": "BetaCorp (20.0%)",
+          "distractor_rationale": "Confused large absolute gain (+40 Cr) with highest percentage growth rate."
+        },
+        {
+          "label": "C",
+          "text": "GammaSys (30.0%)",
+          "distractor_rationale": null
+        },
+        {
+          "label": "D",
+          "text": "DeltaLabs (35 Cr absolute gain)",
+          "distractor_rationale": "Confused highest absolute rupee growth (+35 Cr) with highest percentage growth."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation_summary": "Computing YoY growth = (FY25 - FY24)/FY24 * 100: AlphaTech = 25%, BetaCorp = 20%, GammaSys = 48/160 = 30%, DeltaLabs = 35/250 = 14%. GammaSys is highest at 30.0%.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Compute AlphaTech YoY growth.",
+          "expression": "(150 - 120) / 120 = 30 / 120 = 25.0%"
+        },
+        {
+          "step_number": 2,
+          "description": "Compute BetaCorp YoY growth.",
+          "expression": "(240 - 200) / 200 = 40 / 200 = 20.0%"
+        },
+        {
+          "step_number": 3,
+          "description": "Compute GammaSys YoY growth.",
+          "expression": "(208 - 160) / 160 = 48 / 160 = 30.0%"
+        },
+        {
+          "step_number": 4,
+          "description": "Compute DeltaLabs YoY growth and compare.",
+          "expression": "(285 - 250) / 250 = 35 / 250 = 14.0% => Max is GammaSys (30.0%)"
+        }
+      ],
+      "concepts_tested": [
+        "Data Tables",
+        "Percentage Growth vs Absolute Change"
+      ],
+      "estimated_time_seconds": 85,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-DILR-DI-01",
+        "KB-DILR-VENN-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "((208 - 160) / 160) * 100",
+        "expected_numeric_value": 30.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.569949+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 5.9792,
+        "dense_score": 0.1291,
+        "rrf_score": 0.032979
+      },
+      {
+        "doc_id": "KB-DILR-DI-01",
+        "title": "Tables, Growth Rates, Market Share, and Weighted Ratios",
+        "bm25_score": 21.5013,
+        "dense_score": 0.9062,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 10.1823,
+        "dense_score": 0.3246,
+        "rrf_score": 0.031498
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-018",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0367,
+      "most_similar_id": "CAT-QA-009",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Easy",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-019",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Arrangements",
+      "subtopic": "Linear Seating Arrangement",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": "Six panelists\u2014Arjun, Bhavna, Chetan, Diya, Esha, and Farhan\u2014sit in a single row of 6 chairs numbered 1 to 6 from left to right, all facing North:\n1. Arjun sits at chair 1 or chair 6, and Chetan sits immediately to the right of Arjun.\n2. Exactly two people sit between Chetan and Diya.\n3. Bhavna sits to the immediate left of Diya.\n4. Farhan sits at an even-numbered chair, and Esha does not sit at chair 6.",
+      "question_stem": "Who sits in chair number 3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diya",
+          "distractor_rationale": "Placed Diya at chair 3 instead of leaving two seats between chairs 2 and 5."
+        },
+        {
+          "label": "B",
+          "text": "Esha",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "Bhavna",
+          "distractor_rationale": "Placed Bhavna at chair 3 by miscounting 'two people between' as distance 2."
+        },
+        {
+          "label": "D",
+          "text": "Farhan",
+          "distractor_rationale": "Ignored the constraint that Farhan sits at an even-numbered chair."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "Since Chetan sits immediately right of Arjun, Arjun must be at chair 1 and Chetan at chair 2. Leaving two chairs (3 and 4) between Chetan and Diya places Diya at chair 5 and Bhavna at chair 4. Since Esha is not at chair 6 and Farhan is at an even chair, Esha sits at chair 3 and Farhan at chair 6.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Use Rule 1: Arjun cannot be at chair 6 because Chetan sits to his right.",
+          "expression": "Chair 1 = Arjun, Chair 2 = Chetan"
+        },
+        {
+          "step_number": 2,
+          "description": "Use Rule 2: Two seats between Chair 2 and Diya fixes Diya at Chair 5.",
+          "expression": "Chair 5 = Diya"
+        },
+        {
+          "step_number": 3,
+          "description": "Use Rule 3: Bhavna is immediately left of Diya.",
+          "expression": "Chair 4 = Bhavna"
+        },
+        {
+          "step_number": 4,
+          "description": "Use Rule 4 on remaining seats {3, 6}: Farhan gets even Chair 6, so Esha gets Chair 3.",
+          "expression": "Order: [Arjun, Chetan, Esha, Bhavna, Diya, Farhan]"
+        }
+      ],
+      "concepts_tested": [
+        "Linear Arrangement",
+        "Constraint Elimination",
+        "Uniqueness Deduction"
+      ],
+      "estimated_time_seconds": 95,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-DILR-ARR-01",
+        "KB-DILR-VENN-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "dilr_constraints",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": "linear_6_panelists_chair_3 == 'Esha'",
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.572737+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 5.9792,
+        "dense_score": 0.2168,
+        "rrf_score": 0.033231
+      },
+      {
+        "doc_id": "KB-DILR-ARR-01",
+        "title": "Linear, Circular, and Matrix Arrangements",
+        "bm25_score": 11.6208,
+        "dense_score": 0.7935,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 6.7151,
+        "dense_score": 0.379,
+        "rrf_score": 0.031746
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-019",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0169,
+      "most_similar_id": "CAT-QA-003",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": false,
+      "issues": [
+        {
+          "check_name": "difficulty_calibration",
+          "severity": "WARNING",
+          "message": "Target difficulty 'Easy' differs from estimated cognitive difficulty 'Medium'.",
+          "details": {
+            "target": "Easy",
+            "predicted": "Medium"
+          }
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 3.5,
+      "weighted_score": 4.775
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-020",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Arrangements",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "Easy",
+      "question_format": "MCQ",
+      "passage_or_context": "Six executives\u2014P, Q, R, S, T, and U\u2014sit equally spaced around a circular conference table facing the center:\n1. P sits directly opposite S.\n2. Q sits immediately to the right of P (counter-clockwise when facing center).\n3. R sits directly opposite Q.\n4. T does not sit adjacent to P.",
+      "question_stem": "Who sits directly opposite U?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P",
+          "distractor_rationale": "P is fixed directly opposite S, not U."
+        },
+        {
+          "label": "B",
+          "text": "R",
+          "distractor_rationale": "R is fixed directly opposite Q, not U."
+        },
+        {
+          "label": "C",
+          "text": "Q",
+          "distractor_rationale": "Q is fixed directly opposite R, not U."
+        },
+        {
+          "label": "D",
+          "text": "T",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "The three opposite pairs around the 6-seat circular table are (P, S) from Rule 1 and (Q, R) from Rule 3. Therefore, the remaining two executives, T and U, must sit directly opposite each other (with U adjacent to P and T adjacent to S).",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Fix P and S as the first opposite pair (positions 1 and 4).",
+          "expression": "Opposite pair 1: (P, S)"
+        },
+        {
+          "step_number": 2,
+          "description": "Place Q immediately right of P (position 6) and R opposite Q (position 3).",
+          "expression": "Opposite pair 2: (Q, R)"
+        },
+        {
+          "step_number": 3,
+          "description": "Assign the remaining opposite seats (2 and 5) to U and T using Rule 4 (T not adjacent to P).",
+          "expression": "U at seat 2 (next to P), T at seat 5 (next to S)"
+        },
+        {
+          "step_number": 4,
+          "description": "Read off the executive directly opposite U.",
+          "expression": "Opposite(U) = T"
+        }
+      ],
+      "concepts_tested": [
+        "Circular Symmetry",
+        "Opposite Pairs",
+        "Constraint Deduction"
+      ],
+      "estimated_time_seconds": 100,
+      "retrieved_reference_ids": [
+        "KB-RUBRIC-DIFF-01",
+        "KB-DILR-ARR-01",
+        "KB-DILR-VENN-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "dilr_constraints",
+        "sympy_expression": null,
+        "expected_numeric_value": null,
+        "tolerance": 0.0001,
+        "constraints_code": "circular_6_execs_opposite_U == 'T'",
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.576524+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 5.9792,
+        "dense_score": 0.1992,
+        "rrf_score": 0.033231
+      },
+      {
+        "doc_id": "KB-DILR-ARR-01",
+        "title": "Linear, Circular, and Matrix Arrangements",
+        "bm25_score": 16.0332,
+        "dense_score": 0.84,
+        "rrf_score": 0.032787
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 6.7151,
+        "dense_score": 0.3494,
+        "rrf_score": 0.031746
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-020",
+      "passed": true,
+      "overall_confidence": 0.95,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.221,
+      "most_similar_id": "CAT-DILR-019",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": false,
+      "issues": [
+        {
+          "check_name": "difficulty_calibration",
+          "severity": "WARNING",
+          "message": "Target difficulty 'Easy' differs from estimated cognitive difficulty 'Medium'.",
+          "details": {
+            "target": "Easy",
+            "predicted": "Medium"
+          }
+        }
+      ],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 3.5,
+      "weighted_score": 4.775
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-021",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Data Interpretation",
+      "subtopic": "Market Share & Percentage-Point Shift",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": "Electric Two-Wheeler Unit Sales (in thousands) Across Four Regions:\n| Region | Q1 Units | Q2 Units |\n|--------|----------|----------|\n| North  | 40       | 60       |\n| South  | 80       | 90       |\n| West   | 50       | 75       |\n| East   | 30       | 25       |\n| Total  | 200      | 250      |",
+      "question_stem": "By how many percentage points did the North region's share of total national sales increase from Q1 to Q2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 percentage points",
+          "distractor_rationale": "Divided Q2 North units by Q1 total (200) instead of Q2 total (250)."
+        },
+        {
+          "label": "B",
+          "text": "4.0 percentage points",
+          "distractor_rationale": null
+        },
+        {
+          "label": "C",
+          "text": "50.0 percentage points",
+          "distractor_rationale": "Computed North's unit growth rate (20/40 = 50%) instead of market-share shift."
+        },
+        {
+          "label": "D",
+          "text": "20.0 percentage points",
+          "distractor_rationale": "Reported Q1 market share instead of the change in market share."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation_summary": "North's share in Q1 = 40/200 = 20.0%. North's share in Q2 = 60/250 = 24.0%. The increase is 24.0% - 20.0% = 4.0 percentage points.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Verify Q1 and Q2 national totals.",
+          "expression": "Q1 Total = 40+80+50+30 = 200; Q2 Total = 60+90+75+25 = 250"
+        },
+        {
+          "step_number": 2,
+          "description": "Calculate North's market share in Q1.",
+          "expression": "Share_Q1 = (40 / 200) * 100 = 20.0%"
+        },
+        {
+          "step_number": 3,
+          "description": "Calculate North's market share in Q2.",
+          "expression": "Share_Q2 = (60 / 250) * 100 = 24.0%"
+        },
+        {
+          "step_number": 4,
+          "description": "Subtract Q1 share from Q2 share.",
+          "expression": "Shift = 24.0 - 20.0 = 4.0 percentage points"
+        }
+      ],
+      "concepts_tested": [
+        "Market Share",
+        "Percentage Points vs Percentage Growth",
+        "Table Verification"
+      ],
+      "estimated_time_seconds": 105,
+      "retrieved_reference_ids": [
+        "KB-DILR-DI-01",
+        "KB-DILR-ARR-01",
+        "KB-DILR-VENN-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "(60/250)*100 - (40/200)*100",
+        "expected_numeric_value": 4.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.579185+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-DILR-DI-01",
+        "title": "Tables, Growth Rates, Market Share, and Weighted Ratios",
+        "bm25_score": 20.9727,
+        "dense_score": 0.8883,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DILR-ARR-01",
+        "title": "Linear, Circular, and Matrix Arrangements",
+        "bm25_score": 9.0858,
+        "dense_score": 0.4414,
+        "rrf_score": 0.034018
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 10.1823,
+        "dense_score": 0.3606,
+        "rrf_score": 0.031754
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-021",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.029,
+      "most_similar_id": "KB-QA-EX-01",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-022",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Arrangements",
+      "subtopic": "Assignment & Resource Optimization",
+      "difficulty": "Medium",
+      "question_format": "MCQ",
+      "passage_or_context": "Completion Time Matrix (in hours) for Three Analysts Assigned One-to-One to Three Projects:\n| Analyst | Project X | Project Y | Project Z |\n|---------|-----------|-----------|-----------|\n| Meera   | 8         | 12        | 10        |\n| Nikhil  | 11        | 9         | 14        |\n| Omar    | 7         | 13        | 8         |",
+      "question_stem": "If each analyst must be assigned to exactly one distinct project, what is the minimum possible combined total hours required to complete all three projects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "28 hours",
+          "distractor_rationale": "Suboptimal pairing without checking all one-to-one assignments."
+        },
+        {
+          "label": "B",
+          "text": "26 hours",
+          "distractor_rationale": "Greedy choice assigning Omar to X (7h) first, forcing Meera to Z (10h) -> 7+9+10 = 26h."
+        },
+        {
+          "label": "C",
+          "text": "24 hours",
+          "distractor_rationale": "Summed column minimums (7+9+8) ignoring that Omar cannot handle both X and Z."
+        },
+        {
+          "label": "D",
+          "text": "25 hours",
+          "distractor_rationale": null
+        }
+      ],
+      "correct_answer": "D",
+      "explanation_summary": "Evaluating feasible one-to-one pairings: Meera->X (8), Nikhil->Y (9), Omar->Z (8) totals 25 hours. The greedy alternative Omar->X (7), Nikhil->Y (9), Meera->Z (10) totals 26 hours.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Note that Nikhil is strictly fastest on Project Y (9h), leaving X and Z for Meera and Omar.",
+          "expression": "Nikhil -> Y (9h)"
+        },
+        {
+          "step_number": 2,
+          "description": "Compare the two remaining pairings for Meera and Omar.",
+          "expression": "Case 1: Meera->X (8) + Omar->Z (8) = 16; Case 2: Meera->Z (10) + Omar->X (7) = 17"
+        },
+        {
+          "step_number": 3,
+          "description": "Add Nikhil's 9 hours to the optimal pairing.",
+          "expression": "Min Total = 9 + 16 = 25 hours"
+        }
+      ],
+      "concepts_tested": [
+        "Assignment Problem",
+        "Greedy Trap Avoidance",
+        "Matrix Optimization"
+      ],
+      "estimated_time_seconds": 115,
+      "retrieved_reference_ids": [
+        "KB-DILR-ARR-01",
+        "KB-DILR-DI-01",
+        "KB-DILR-VENN-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "min(8+9+8, 10+9+7, 8+14+13, 12+11+8, 12+14+7, 10+11+13)",
+        "expected_numeric_value": 25.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.582431+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-DILR-ARR-01",
+        "title": "Linear, Circular, and Matrix Arrangements",
+        "bm25_score": 12.8092,
+        "dense_score": 0.7507,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DILR-DI-01",
+        "title": "Tables, Growth Rates, Market Share, and Weighted Ratios",
+        "bm25_score": 8.9056,
+        "dense_score": 0.6651,
+        "rrf_score": 0.034839
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 6.7151,
+        "dense_score": 0.4032,
+        "rrf_score": 0.031746
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-022",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0693,
+      "most_similar_id": "CAT-QA-005",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Medium",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-023",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Games and Tournaments",
+      "subtopic": "Round-Robin Points Invariant",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": "In a single round-robin football league of 5 teams, every team plays every other team exactly once. A win awards 3 points, a draw awards 1 point to each team, and a loss awards 0 points. At the end of the tournament, the sum of points scored by all 5 teams combined is 27.",
+      "question_stem": "How many matches in the tournament ended in a draw?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3",
+          "distractor_rationale": null
+        },
+        {
+          "label": "B",
+          "text": "7",
+          "distractor_rationale": "Reported the number of decisive matches instead of drawn matches."
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "distractor_rationale": "Miscounted total round-robin matches as 9 instead of C(5,2) = 10."
+        },
+        {
+          "label": "D",
+          "text": "5",
+          "distractor_rationale": "Assumed a draw awards 0 total points instead of 2 combined points."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation_summary": "A 5-team single round-robin has C(5,2) = 10 matches. Each decisive match distributes 3 total points, whereas each draw distributes 2 total points (1 point lost relative to 3). Thus, draws = 30 - 27 = 3.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Compute total matches in a 5-team single round-robin.",
+          "expression": "M = C(5, 2) = 5 * 4 / 2 = 10 matches"
+        },
+        {
+          "step_number": 2,
+          "description": "Model total league points in terms of drawn matches d.",
+          "expression": "Total Points = 3*(10 - d) + 2*d = 30 - d"
+        },
+        {
+          "step_number": 3,
+          "description": "Equate to the observed total of 27 points and solve for d.",
+          "expression": "30 - d = 27 => d = 3"
+        }
+      ],
+      "concepts_tested": [
+        "Round-Robin Matches",
+        "Points Conservation Invariant",
+        "Linear Equations"
+      ],
+      "estimated_time_seconds": 130,
+      "retrieved_reference_ids": [
+        "KB-DILR-GT-01",
+        "KB-DILR-VENN-01",
+        "KB-RUBRIC-DIFF-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "3 * 10 - 27",
+        "expected_numeric_value": 3.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.586356+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-DILR-GT-01",
+        "title": "Round-Robin Points Tables and Knockout Brackets",
+        "bm25_score": 24.8125,
+        "dense_score": 0.9565,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 6.7151,
+        "dense_score": 0.2612,
+        "rrf_score": 0.034286
+      },
+      {
+        "doc_id": "KB-RUBRIC-DIFF-01",
+        "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+        "bm25_score": 5.9792,
+        "dense_score": 0.1528,
+        "rrf_score": 0.03101
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-023",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0279,
+      "most_similar_id": "CAT-DILR-021",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  },
+  {
+    "question": {
+      "question_id": "CAT-DILR-024",
+      "section": "Data Interpretation & Logical Reasoning",
+      "topic": "Set Theory and Venn Diagrams",
+      "subtopic": "Three-Set Region Counting",
+      "difficulty": "Hard",
+      "question_format": "MCQ",
+      "passage_or_context": "In a survey of 120 MBA students regarding three electives\u2014Finance, Marketing, and Strategy:\n- 65 students opted for Finance, 55 opted for Marketing, and 50 opted for Strategy.\n- 15 students opted for all three electives.\n- 10 students opted for none of the three electives.",
+      "question_stem": "How many students opted for EXACTLY two of the three electives?",
+      "options": [
+        {
+          "label": "A",
+          "text": "45",
+          "distractor_rationale": "Included students who took all three electives instead of strictly two."
+        },
+        {
+          "label": "B",
+          "text": "65",
+          "distractor_rationale": "Reported students taking exactly one elective instead of exactly two."
+        },
+        {
+          "label": "C",
+          "text": "30",
+          "distractor_rationale": null
+        },
+        {
+          "label": "D",
+          "text": "60",
+          "distractor_rationale": "Forgot to subtract 2 * (all three) from the excess sum."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation_summary": "Let e1, e2, e3 denote students choosing exactly 1, 2, and 3 electives. We have e1 + e2 + 15 = 110 (so e1 + e2 = 95) and e1 + 2*e2 + 45 = 170 (so e1 + 2*e2 = 125). Subtracting gives e2 = 30.",
+      "solution_steps": [
+        {
+          "step_number": 1,
+          "description": "Find the number of students choosing at least one elective.",
+          "expression": "|F u M u S| = 120 - 10 = 110"
+        },
+        {
+          "step_number": 2,
+          "description": "Write the region-sum equations for e1 (exactly 1), e2 (exactly 2), and e3 (all 3).",
+          "expression": "e1 + e2 + 15 = 110 => e1 + e2 = 95"
+        },
+        {
+          "step_number": 3,
+          "description": "Use the weighted sum of individual set counts.",
+          "expression": "e1 + 2*e2 + 3*15 = 65 + 55 + 50 = 170 => e1 + 2*e2 = 125"
+        },
+        {
+          "step_number": 4,
+          "description": "Subtract the two equations to isolate e2.",
+          "expression": "e2 = 125 - 95 = 30"
+        }
+      ],
+      "concepts_tested": [
+        "Three-Set Venn Diagrams",
+        "Inclusion-Exclusion",
+        "Exact-Region Equations"
+      ],
+      "estimated_time_seconds": 145,
+      "retrieved_reference_ids": [
+        "KB-DILR-VENN-01",
+        "KB-DILR-GT-01",
+        "KB-DILR-ARR-01"
+      ],
+      "verification_spec": {
+        "verifier_type": "sympy_expr",
+        "sympy_expression": "(65 + 55 + 50 - 3*15) - (120 - 10 - 15)",
+        "expected_numeric_value": 30.0,
+        "tolerance": 0.0001,
+        "constraints_code": null,
+        "grounding_evidence_spans": []
+      },
+      "generator_backend": "offline_procedural_sympy",
+      "generation_attempt": 1,
+      "created_at": "2026-12-17T15:09:12.589185+00:00"
+    },
+    "retrieved_references": [
+      {
+        "doc_id": "KB-DILR-VENN-01",
+        "title": "Three-Set Venn Diagrams and Maxima-Minima",
+        "bm25_score": 37.2153,
+        "dense_score": 0.9681,
+        "rrf_score": 0.03541
+      },
+      {
+        "doc_id": "KB-DILR-GT-01",
+        "title": "Round-Robin Points Tables and Knockout Brackets",
+        "bm25_score": 6.1447,
+        "dense_score": 0.2615,
+        "rrf_score": 0.034562
+      },
+      {
+        "doc_id": "KB-DILR-ARR-01",
+        "title": "Linear, Circular, and Matrix Arrangements",
+        "bm25_score": 5.992,
+        "dense_score": 0.2235,
+        "rrf_score": 0.03125
+      }
+    ],
+    "validation": {
+      "question_id": "CAT-DILR-024",
+      "passed": true,
+      "overall_confidence": 1.0,
+      "answer_key_verified": true,
+      "ambiguity_score": 0.0,
+      "max_duplicate_similarity": 0.0311,
+      "most_similar_id": "CAT-VARC-012",
+      "curriculum_alignment_score": 1.0,
+      "predicted_difficulty": "Hard",
+      "difficulty_match": true,
+      "issues": [],
+      "routing_decision": "AUTO_APPROVE_AUDIT_SAMPLE"
+    },
+    "rubric": {
+      "factual_accuracy": 5.0,
+      "syllabus_alignment": 5.0,
+      "explanation_quality": 5.0,
+      "distractor_and_clarity": 5.0,
+      "difficulty_calibration": 5.0,
+      "weighted_score": 5.0
+    }
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "doc_id": "KB-QA-ARITH-01",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "title": "Percentages, Profit & Loss, and Successive Discounts",
+    "content": "CAT Arithmetic frequently tests successive percentage changes, markup-discount chains, dishonest shopkeeper weight manipulation, and cost-price vs selling-price base shifts. Key identities: net percentage change for +a% and -b% is (a - b - ab/100)%. Markup m% followed by discount d% yields profit percentage (m - d - md/100)%. Always distinguish profit on CP from margin on SP.",
+    "metadata": {"subtopics": ["Percentages", "Profit and Loss", "Successive Change"], "source_taxonomy": "CAT Official Syllabus & Standard Prep"}
+  },
+  {
+    "doc_id": "KB-QA-ARITH-02",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "difficulty": "Hard",
+    "title": "Time, Speed, Distance, Relative Speed, and Circular Tracks",
+    "content": "Core CAT TSD concepts include constant-distance harmonic mean average speed 2v1v2/(v1+v2), relative speed in opposite (v1+v2) and same (|v1-v2|) directions, meeting points on linear and circular tracks, escalators, and boats & streams. For two runners on a circular track of length L with speeds v1 and v2, first meeting time is L/(v1+v2) opposite or L/|v1-v2| same direction, and distinct meeting points equal (v1+v2)/gcd(v1,v2) or |v1-v2|/gcd(v1,v2).",
+    "metadata": {"subtopics": ["Time Speed Distance", "Relative Speed", "Circular Tracks"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-ARITH-03",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "title": "Time and Work, Pipes & Cisterns, and Efficiency Ratios",
+    "content": "Time and Work problems model total work as LCM of individual completion times. Combined rate equals sum of individual rates (inlet positive, outlet negative). Alternate-day working cycles require computing complete cycle work first, then handling the remaining fraction carefully to avoid off-by-one errors.",
+    "metadata": {"subtopics": ["Time and Work", "Pipes and Cisterns", "Efficiency"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-ARITH-04",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "title": "Mixtures, Alligations, and Repeated Replacement",
+    "content": "Alligation rule links weighted average concentration to inverse ratio of distances from the mean. For repeated replacement of x liters from a vessel of volume V containing pure liquid, remaining fraction after n operations is ((V - x)/V)^n. When replacing with a mixture rather than pure water, track the invariant solute directly.",
+    "metadata": {"subtopics": ["Mixtures", "Alligations", "Replacement"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-ALG-01",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "title": "Quadratic Equations, Vieta's Formulas, and Nature of Roots",
+    "content": "For ax^2 + bx + c = 0 (a != 0), sum of roots = -b/a and product of roots = c/a. Real roots require discriminant D = b^2 - 4ac >= 0; integer roots require D to be a perfect square. Symmetric expressions of roots such as r1^2 + r2^2 = (r1+r2)^2 - 2r1r2 and 1/r1 + 1/r2 = -b/c are staples of CAT Algebra.",
+    "metadata": {"subtopics": ["Quadratic Equations", "Vieta Formulas", "Discriminant"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-ALG-02",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Hard",
+    "title": "Logarithms, Exponents, and Arithmetic/Geometric Progressions",
+    "content": "CAT tests change-of-base log_a(b) = ln(b)/ln(a), domain constraints (argument > 0, base > 0, base != 1), and AP/GP sums. AM-GM inequality (a+b)/2 >= sqrt(ab) for positive reals is frequently combined with quadratic or logarithmic optimization problems.",
+    "metadata": {"subtopics": ["Logarithms", "Progressions", "AM-GM Inequality"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-GEO-01",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "title": "Triangles, Circles, Similarity, and Mensuration",
+    "content": "Key CAT Geometry tools: similar triangles area ratio equals square of side ratio; Stewart's theorem and Apollonius theorem for medians; tangent-secant theorem PT^2 = PA * PB; inscribed angle theorem; Hero's formula; inradius r = Area/s and circumradius R = abc/(4*Area). For right triangles, inradius r = (a + b - c)/2.",
+    "metadata": {"subtopics": ["Triangles", "Circles", "Mensuration", "Similarity"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-NUM-01",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Hard",
+    "title": "Modular Arithmetic, Remainders, Divisibility, and Factor Counting",
+    "content": "Number of factors of N = p1^a * p2^b * ... is (a+1)(b+1)... Euler's totient theorem and Fermat's Little Theorem simplify high-power remainders. Trailing zeros in n! equal sum_{k>=1} floor(n / 5^k). Chinese Remainder Theorem resolves simultaneous congruences with coprime moduli.",
+    "metadata": {"subtopics": ["Remainders", "Factors", "Divisibility", "Factorials"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-MOD-01",
+    "doc_type": "syllabus_concept",
+    "section": "Quantitative Aptitude",
+    "topic": "Modern Math",
+    "difficulty": "Hard",
+    "title": "Permutations, Combinations, Probability, and Inclusion-Exclusion",
+    "content": "CAT Modern Math covers linear/circular arrangements, distribution of identical objects into distinct boxes using stars-and-bars C(n+r-1, r-1), derangements, conditional probability, and Bayes' theorem. Always verify whether objects and boxes are identical or distinct, and whether empty boxes are allowed.",
+    "metadata": {"subtopics": ["Combinatorics", "Probability", "Stars and Bars"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-QA-EX-01",
+    "doc_type": "exemplar_question",
+    "section": "Quantitative Aptitude",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "title": "Exemplar: Dishonest Trader with Markup and Discount",
+    "content": "Exemplar Stem: A merchant marks up goods by 40% above cost price and offers a 15% discount on the marked price. What is the overall percentage profit? Solution: Let CP = 100. MP = 140. SP = 140 * 0.85 = 119. Profit = 19%. Distractor traps: 25% (naive 40-15 subtraction), 21% (multiplying 0.15 of CP), 17.5% (rounding error).",
+    "metadata": {"subtopics": ["Profit and Loss"], "expected_time_sec": 75}
+  },
+  {
+    "doc_id": "KB-QA-EX-02",
+    "doc_type": "exemplar_question",
+    "section": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Hard",
+    "title": "Exemplar: Quadratic Roots Transformation",
+    "content": "Exemplar Stem: If alpha and beta are the roots of x^2 - 7x + 10 = 0, find the value of alpha^3 + beta^3. Solution: alpha + beta = 7, alpha*beta = 10. alpha^3 + beta^3 = (alpha+beta)^3 - 3*alpha*beta*(alpha+beta) = 343 - 210 = 133. Distractor traps: 343 (forgetting cross term), 273 (using 2*ab instead of 3*ab).",
+    "metadata": {"subtopics": ["Quadratic Equations"], "expected_time_sec": 90}
+  },
+  {
+    "doc_id": "KB-VARC-RC-01",
+    "doc_type": "syllabus_concept",
+    "section": "Verbal Ability & Reading Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "title": "RC Inference, Main Idea, and Author's Tone Standards",
+    "content": "CAT Reading Comprehension passages (300-500 words) draw from philosophy, economics, science, history, and sociology. Correct inference answers must be strictly entailed by the passage without external assumptions. Common CAT trap options include: (1) Extreme/absolute qualifiers ('always', 'solely'), (2) Out-of-scope extrapolations, (3) Reversed causality, and (4) Narrow detail mistaken for main idea.",
+    "metadata": {"subtopics": ["Inference", "Main Idea", "Author Tone", "Strengthen/Weaken"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-VARC-PS-01",
+    "doc_type": "syllabus_concept",
+    "section": "Verbal Ability & Reading Comprehension",
+    "topic": "Para Summary",
+    "difficulty": "Medium",
+    "title": "Para Summary Evaluation Criteria",
+    "content": "A strong CAT Para Summary captures the central argument and essential nuance of a 70-120 word paragraph without introducing new claims, distorting the author's tone, or omitting a critical contrast ('however', 'yet', 'although'). Distractors typically drop the pivotal qualifier, overgeneralize an example, or invert cause and effect.",
+    "metadata": {"subtopics": ["Para Summary", "Central Argument"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-VARC-PJ-01",
+    "doc_type": "syllabus_concept",
+    "section": "Verbal Ability & Reading Comprehension",
+    "topic": "Para Jumbles",
+    "difficulty": "Hard",
+    "title": "Para Jumbles and Odd One Out Coherence Rules",
+    "content": "CAT Para Jumbles (4-5 sentences) rely on mandatory pairs formed by pronoun-antecedent links, chronological markers, general-to-specific flow, and discourse transitions ('however', 'consequently', 'this shift'). Odd One Out questions include 4 sentences forming a coherent paragraph and 1 sentence that shares surface vocabulary but shifts topic or perspective.",
+    "metadata": {"subtopics": ["Para Jumbles", "Odd One Out", "Coherence"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-VARC-EX-01",
+    "doc_type": "exemplar_question",
+    "section": "Verbal Ability & Reading Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "title": "Exemplar: Evaluating Nuanced Economic Arguments",
+    "content": "Exemplar Pattern: Passage contrasts GDP growth with ecological accounting, noting that while GDP captures market transactions effectively, it treats resource depletion as income rather than capital depreciation. Question asks what can be inferred about the author's view of GDP. Correct answer recognizes both utility (market measurement) and limitation (ignoring depletion), rejecting extreme options that claim GDP is completely useless.",
+    "metadata": {"subtopics": ["Inference"], "expected_time_sec": 120}
+  },
+  {
+    "doc_id": "KB-DILR-ARR-01",
+    "doc_type": "syllabus_concept",
+    "section": "Data Interpretation & Logical Reasoning",
+    "topic": "Arrangements",
+    "difficulty": "Medium",
+    "title": "Linear, Circular, and Matrix Arrangements",
+    "content": "CAT Arrangement sets specify entities, attributes (roles, cities, scores), and relational constraints (adjacent, opposite, strictly greater, neither-nor). Every valid question must have a uniquely determined answer (or explicitly ask for 'cannot be determined' / 'minimum possible'). Over-constrained sets cause contradictions; under-constrained sets cause ambiguity.",
+    "metadata": {"subtopics": ["Linear Arrangement", "Circular Arrangement", "Matrix Puzzles"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-DILR-DI-01",
+    "doc_type": "syllabus_concept",
+    "section": "Data Interpretation & Logical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "title": "Tables, Growth Rates, Market Share, and Weighted Ratios",
+    "content": "CAT Data Interpretation emphasizes multi-step reasoning over raw calculation: percentage point difference vs percentage growth, CAGR approximation, missing-value tables reconstructed from row/column totals, and ratio comparisons across categories. Always verify that table totals are internally consistent.",
+    "metadata": {"subtopics": ["Tables", "Percentage Growth", "Ratios"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-DILR-GT-01",
+    "doc_type": "syllabus_concept",
+    "section": "Data Interpretation & Logical Reasoning",
+    "topic": "Games and Tournaments",
+    "difficulty": "Hard",
+    "title": "Round-Robin Points Tables and Knockout Brackets",
+    "content": "In a single round-robin tournament of N teams, total matches = N(N-1)/2. If a win awards W points, a draw D points to each team, and a loss 0 points, total points across all teams = W*(decisive matches) + 2D*(drawn matches). Sum of wins must equal sum of losses, and sum of draws must be even.",
+    "metadata": {"subtopics": ["Round Robin", "Points Table", "Knockout"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-DILR-VENN-01",
+    "doc_type": "syllabus_concept",
+    "section": "Data Interpretation & Logical Reasoning",
+    "topic": "Set Theory and Venn Diagrams",
+    "difficulty": "Hard",
+    "title": "Three-Set Venn Diagrams and Maxima-Minima",
+    "content": "For three sets A, B, C in a universe U: |A u B u C| = |A| + |B| + |C| - (sum of pairwise intersections) + |A n B n C|. Also, sum of individual set sizes = (exactly 1) + 2*(exactly 2) + 3*(exactly 3). Maxima-minima problems bound |A n B n C| using non-negativity of all 8 regions.",
+    "metadata": {"subtopics": ["Venn Diagrams", "Maxima Minima", "Inclusion Exclusion"], "source_taxonomy": "CAT Official Syllabus"}
+  },
+  {
+    "doc_id": "KB-RUBRIC-DIFF-01",
+    "doc_type": "difficulty_rubric",
+    "section": "Quantitative Aptitude",
+    "topic": "Difficulty Calibration",
+    "difficulty": "Easy",
+    "title": "CAT Difficulty Calibration Rubric (Easy / Medium / Hard)",
+    "content": "Easy (60-90s): Direct single-concept application, 2-3 clean reasoning steps, minimal casework, straightforward numbers. Medium (90-150s): Combines 2 concepts or requires an intermediate transformation, 3-5 reasoning steps, plausible error-based distractors. Hard (150-240s): Multi-concept synthesis, optimization/casework/subtle constraint deduction, 5+ reasoning steps, high cognitive load and sophisticated trap options.",
+    "metadata": {"tiers": ["Easy", "Medium", "Hard"]}
+  },
+  {
+    "doc_id": "KB-DIST-PAT-01",
+    "doc_type": "distractor_pattern",
+    "section": "Quantitative Aptitude",
+    "topic": "Distractor Design",
+    "difficulty": "Medium",
+    "title": "CAT Distractor Engineering Taxonomy",
+    "content": "High-quality CAT distractors represent realistic cognitive slips rather than random numbers: (1) Base-error in percentages (using SP instead of CP), (2) Arithmetic mean used instead of harmonic mean in TSD, (3) Forgetting boundary/constraint conditions in Algebra/Number System, (4) Off-by-one errors in alternate-day work or inclusive counting, (5) Scope shift or extreme modifier in VARC, (6) Swapping row/column totals in DI.",
+    "metadata": {"taxonomy": "Cognitive Error Distractors"}
+  }
+]
